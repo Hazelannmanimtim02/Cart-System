@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+.h3{
+    @apply font-serif md:text-5xl text-center text-orange-300 -mb-1 uppercase  xl:text-rose-900
+}
+.p{
+    @apply font-sans text-xs text-center text-rose-700 italic xl:font-bold xl:caret-rose-800;
+}
+
+.Car{
+    @apply col-span-1 bg-amber-200 text-emerald-600 p-5 rounded-sm text-center
+}
+
+.shoes{
+    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+}
+.bag{
+    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+}
+.perfume{
+    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+}
+.short{
+    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+}
+.slipper{
+    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+}
+
+
+
