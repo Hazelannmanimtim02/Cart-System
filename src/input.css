@@ -8,23 +8,23 @@
 }
 
 .Car{
-    @apply col-span-1 bg-amber-200 text-emerald-600 p-5 rounded-sm text-center
+    @apply col-span-1 bg-rose-300 text-pink-600  p-5 rounded-sm text-center h-50 w-auto ;
 }
 
 .shoes{
-    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+    @apply col-span-1 bg-rose-300 text-pink-600 p-5 rounded-sm text-center  h-50 w-auto ;
 }
 .bag{
-    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+    @apply col-span-1 bg-rose-300 text-pink-600 p-5 rounded-sm text-center  h-50 w-auto ;
 }
 .perfume{
-    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+    @apply col-span-1 bg-rose-300 text-pink-600 p-5 rounded-sm text-center  h-50 w-auto ;
 }
 .short{
-    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+    @apply col-span-1 bg-rose-300 text-pink-600 p-5 rounded-sm text-center  h-50 w-auto ;
 }
 .slipper{
-    @apply col-span-1 bg-rose-200 text-pink-600 p-5 rounded-sm text-center
+    @apply col-span-1 bg-rose-300 text-pink-600 p-5 rounded-sm text-center  h-50 w-auto ;
 }
 
 
